@@ -93,6 +93,7 @@
                 android:text="Forget your password?"
                 android:textColor="@color/textos" />
 
+
             <com.google.android.material.button.MaterialButton
                 style="@style/Boton"
                 android:id="@+id/boton1"
@@ -101,6 +102,7 @@
                 android:drawableLeft="@drawable/account_box_24_ic"
                 android:drawableTint="@color/white"
                 android:text="LOGIN" />
+
 
             <com.google.android.material.button.MaterialButton
                 style="@style/Boton"
