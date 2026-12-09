@@ -6,6 +6,6 @@ import retrofit2.http.GET
 interface RandomUsersEndpoints {
 
     @GET("api/?results=100")
-    suspend fun getOneUsersRandom(): RandomUser
+    suspend fun getOneUsersRandom() : RandomUser
 
 }

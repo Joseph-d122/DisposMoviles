@@ -56,10 +56,10 @@ dependencies {
     implementation(libs.room)
     ksp(libs.ksp.compiler)
 
-    // Import the Firebase BoM
     implementation(platform("com.google.firebase:firebase-bom:33.9.0"))
-    //metricas
     implementation("com.google.firebase:firebase-analytics")
-    //Firebase AUTH
+    // Add the dependency for the Firebase Authentication library
+    // When using the BoM, you don't specify versions in Firebase library dependencies
     implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
 }

@@ -12,13 +12,13 @@ import com.example.firstapp.domain.entities.UserUIEntity
 import com.example.firstapp.domain.userCases.GetAllUsersUserCase
 import com.example.firstapp.presentation.adapters.UserAdapter
 import com.google.android.material.snackbar.Snackbar
+import com.google.firebase.auth.FirebaseAuth
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 class FirstFragment : Fragment() {
-
-
+    private lateinit var auth: FirebaseAuth
     private lateinit var binding: FragmentFirstBinding
 
     private lateinit var useradapter: UserAdapter
@@ -73,7 +73,7 @@ class FirstFragment : Fragment() {
             binding.ldRV1.visibility = View.VISIBLE
 
             var data = withContext(Dispatchers.IO) {
-                GetAllUsersUserCase(requireContext()).invoke()
+                GetAllUsersUserCase(requireContext(),auth).invoke()
             }
 
             useradapter = UserAdapter(

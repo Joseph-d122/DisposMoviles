@@ -102,9 +102,18 @@
                 android:drawableTint="@color/white"
                 android:text="LOGIN" />
 
+            <com.google.android.material.button.MaterialButton
+                style="@style/Boton"
+                android:id="@+id/btn_firebase"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:drawableLeft="@drawable/account_box_24_ic"
+                android:drawableTint="@color/white"
+                android:text="Guardar Firebase" />
+
 
             <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnRegistrar2"
+                android:id="@+id/botonRegistrar"
                 style="@style/Boton"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
