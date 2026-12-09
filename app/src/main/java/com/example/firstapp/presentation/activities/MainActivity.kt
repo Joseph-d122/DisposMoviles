@@ -6,8 +6,6 @@ import androidx.fragment.app.Fragment
 import com.example.firstapp.R
 import com.example.firstapp.databinding.ActivityMainBinding
 import com.example.firstapp.presentation.fragments.FirstFragment
-import com.example.firstapp.presentation.fragments.SecondFragment
-
 
 class MainActivity : AppCompatActivity() {
 
@@ -46,11 +44,6 @@ class MainActivity : AppCompatActivity() {
             when (item.itemId) {
                 R.id.item1 -> {
                     changeFragment(FirstFragment())
-                    true
-                }
-
-                R.id.item2 -> {
-                    changeFragment(SecondFragment())
                     true
                 }
 

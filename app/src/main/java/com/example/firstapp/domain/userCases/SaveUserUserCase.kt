@@ -5,7 +5,6 @@ import com.example.firstapp.domain.repository.UsersRepository
 
 class SaveUserUserCase(val userRepository: UsersRepository) {
 
-    suspend fun invoke(users: List<UserUIEntity>) {
-        userRepository.saveUsers(users)
-    }
+    suspend operator fun invoke(users: List<UserUIEntity>): String = userRepository.saveUsers(users)
+
 }

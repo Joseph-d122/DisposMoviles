@@ -1,20 +1,16 @@
 package com.example.firstapp.domain.userCases
 
-import android.content.Context
-import com.example.firstapp.data.local.repository.AppDataBase
-import com.example.firstapp.data.network.repositories.UserAPIRepository
 import com.example.firstapp.domain.entities.UserUIEntity
 import com.example.firstapp.domain.repository.UsersRepository
-import com.google.firebase.auth.FirebaseAuth
 
-class GetAllUsersUserCase(private val context: Context,private val auth: FirebaseAuth) {
+class GetAllUsersUserCase(private val userRepository: UsersRepository) {
 
-    suspend fun invoke(): List<UserUIEntity> =
-        UsersRepository(
-            db = AppDataBase.getInstanceDB(context),
-            api = UserAPIRepository,
-            context = context,
-            auth
-        ).getAllUsers()
-
+    /* TODO: Corregir el caso de uso.
+     * El caso de uso dice que se debe obtener los datos
+     * y mostar en consola la cantidad de datos que se han obtenido.
+     * La cantidad de datos que deben ser recuperados son 34.
+     */
+    suspend operator fun invoke(): List<UserUIEntity> {
+        userRepository.getAllUsers(34)
+    }
 }

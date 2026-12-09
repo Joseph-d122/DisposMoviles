@@ -9,6 +9,8 @@ import com.example.firstapp.domain.entities.UserUIEntity
 import com.example.firstapp.databinding.UserListLayoutBinding
 import com.squareup.picasso.Picasso
 
+// TODO: Implementar DiffUtil
+
 class UserAdapter(
     private var listUsers: List<UserUIEntity>,
     private val onSelectedItem: (UserUIEntity) -> Unit,
@@ -61,6 +63,4 @@ class UserAdapter(
 
         }
     }
-
-
 }

@@ -1,17 +1,18 @@
 package com.example.firstapp.data.network.repositories
 
-import com.example.firstapp.data.network.endpoints.RandomUsersEndpoints
+import com.example.firstapp.data.network.endpoints.UserAPIEndpoints
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
-object UserAPIRepository {
+// TODO: "Corregir lo necesario para que funcione el proyecto
+class UserAPIRepository {
 
-    val execute: RandomUsersEndpoints by lazy {
+    val execute: UserAPIEndpoints by lazy {
 
         Retrofit.Builder()
             .baseUrl("https://randomuser.me/")
             .addConverterFactory(GsonConverterFactory.create())
             .build()
-            .create(RandomUsersEndpoints::class.java)
+            .create(UserAPIEndpoints::class.java)
     }
 }

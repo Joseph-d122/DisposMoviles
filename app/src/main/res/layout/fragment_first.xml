@@ -27,14 +27,14 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <!-- TODO: Update blank fragment layout -->
+
         <TextView
             android:id="@+id/txtSaludo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:gravity="center"
-            android:text="@string/hello_blank_fragment"
+            android:text="Listando elementos en RecyclerView"
             android:textColor="@color/white"
             android:textSize="24sp" />
 

@@ -32,15 +32,9 @@
             android:name=".presentation.activities.MainActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
-
         <meta-data
             android:name="preloaded_fonts"
             android:resource="@array/preloaded_fonts" />
-
-        <activity
-            android:name=".presentation.activities.RegisterUser"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

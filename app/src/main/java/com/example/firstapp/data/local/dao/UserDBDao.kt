@@ -13,16 +13,7 @@ interface UserDBDao {
     @Query("select * from UserDBEntity")
     suspend fun getAllUsers(): List<UserDBEntity>
 
-    @Query("select * from UserDBEntity where idValue = :id")
-    suspend fun getOneUserForID(id: String): UserDBEntity
-
-    @Delete
-    suspend fun deleteUser(us: UserDBEntity)
-
-    @Query("Delete from UserDBEntity")
-    suspend fun deleteAllUsers()
-
-    @Insert
+    @Query
     suspend fun insertUser(us: List<UserDBEntity>
     )
 

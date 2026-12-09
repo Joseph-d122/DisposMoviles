@@ -8,11 +8,11 @@ import com.example.firstapp.data.local.dao.UserDBDao
 import com.example.firstapp.data.local.entities.UserDBEntity
 import kotlin.concurrent.Volatile
 
-@Database(entities = [UserDBEntity::class], version = 1)
-abstract class AppDataBase : RoomDatabase() {
+// TODO : Corregir el código para que funcione correctamente
+@Database()
+abstract class AppDataBase  {
 
     abstract fun UserDBDao(): UserDBDao
-
 
     companion object {
 
